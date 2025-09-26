@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %}DigitalMenu.et - Home{% endblock %}
+
+{% block content %}
+<div class="hero-section text-center mb-5">
+    <h1 class="display-4 fw-bold mb-4">Digital Menus for Ethiopian Restaurants</h1>
+    <p class="lead mb-4">Beautiful digital menus with QR codes that work alongside your existing website</p>
+</div>
+
+<div class="row mb-5">
+    <div class="col-md-8 mx-auto text-center">
+        <h2 class="mb-3">Featured Restaurants</h2>
+        <p class="text-muted">Select a restaurant to view their digital menu</p>
+        
+        <div class="search-box">
+            <div class="input-group">
+                <span class="input-group-text"><i class="fas fa-search"></i></span>
+                <input type="text" class="form-control" placeholder="Search for restaurants..." id="restaurant-search">
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row" id="restaurant-container">
+    <!-- Restaurant cards will be dynamically inserted here -->
+</div>
+{% endblock %}

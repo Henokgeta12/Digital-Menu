@@ -1,0 +1,77 @@
+{% extends "base.html" %}
+
+{% block title %}Add Restaurant - DigitalMenu.et{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow-lg border-0 rounded-4">
+                <div class="card-header bg-dark text-white text-center rounded-top-4">
+                    <h3 class="mb-0">Add a New Restaurant</h3>
+                </div>
+                <div class="card-body p-4">
+                    <form method="POST" action="{{ url_for('owner.add_restaurant') }}">
+                        <!-- Restaurant Name -->
+                        <div class="mb-3">
+                            <label for="name" class="form-label fw-semibold">Restaurant Name</label>
+                            <input type="text" class="form-control" id="name" name="name" 
+                                   placeholder="Enter restaurant name" required>
+                        </div>
+
+                        <!-- Slug -->
+                        <div class="mb-3">
+                            <label for="slug" class="form-label fw-semibold">Slug (URL Friendly)</label>
+                            <input type="text" class="form-control" id="slug" name="slug" 
+                                   placeholder="unique-restaurant-name" required>
+                            <small class="form-text text-muted">Used in the restaurant’s menu URL</small>
+                        </div>
+
+                        <!-- Description -->
+                        <div class="mb-3">
+                            <label for="description" class="form-label fw-semibold">Description</label>
+                            <textarea class="form-control" id="description" name="description" rows="3" 
+                                      placeholder="Write a short description..."></textarea>
+                        </div>
+
+                        <!-- Phone Number -->
+                        <div class="mb-3">
+                            <label for="phone_number" class="form-label fw-semibold">Phone Number</label>
+                            <input type="text" class="form-control" id="phone_number" name="phone_number" 
+                                   placeholder="+2519...">
+                        </div>
+
+                        <!-- Website -->
+                        <div class="mb-3">
+                            <label for="website" class="form-label fw-semibold">Website</label>
+                            <input type="url" class="form-control" id="website" name="website" 
+                                   placeholder="https://example.com">
+                        </div>
+
+                        <!-- Logo URL -->
+                        <div class="mb-3">
+                            <label for="logo_url" class="form-label fw-semibold">Logo URL</label>
+                            <input type="url" class="form-control" id="logo_url" name="logo_url" 
+                                   placeholder="https://example.com/logo.png">
+                        </div>
+
+                        <!-- Address -->
+                        <div class="mb-3">
+                            <label for="address" class="form-label fw-semibold">Address</label>
+                            <textarea class="form-control" id="address" name="address" rows="2" 
+                                      placeholder="Street, City, Region"></textarea>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-primary btn-lg rounded-pill">
+                                <i class="fas fa-plus-circle me-2"></i> Add Restaurant
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,10 @@
+Flask
+Flask-SQLAlchemy
+Flask-JWT-Extended
+Flask-CORS
+Flask-Migrate
+Werkzeug
+qrcode
+Pillow
+python-dotenv
+flask_migrate
